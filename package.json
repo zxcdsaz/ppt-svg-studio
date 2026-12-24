@@ -1,0 +1,12 @@
+{
+  "name": "ppt-svg-studio-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PPT SVG Studio skill runtime deps: SVG validation/render, PPTX assembly",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "playwright-core": "^1.55.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}
